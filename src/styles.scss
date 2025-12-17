@@ -8,14 +8,30 @@
 
 :root {
   --primary-color: #9333ea; // Morado principal
-  --secondary-color: #f472b6; // Rosa/Magenta
-  --background-color: #0c0a09; // Negro/Gris muy oscuro
+
+  --secondary-color: #c0206a; // Rosa/Magenta
+
+  --background-color: #0C050F; // Violetaprofundo
+
   --text-color: #f5f5f5;
-  --text-color-claro: #ffffff; // Blanco roto
+
+  --lava-bg:        #30061a;
+  --lava-blob-1:    #510a2d;
+  --lava-blob-2:    #7b0f41;
+  --lava-blob-3:    #9f1855;
+  --lava-blob-4:    #c0206a;
+
+  --accent-1:    #ff4f9a;
+  --accent-2:    #1a0310;
+  --accent-3:    #25bbdb;
+
+  --whiteHover: #ffffff;
+  --whiteIcon: #e6e6e6;
 }
 
+
 html{
-  font-size: 1.5rem;
+  font-size: 16px;
   font-family: "Roboto", sans-serif;
   min-width: 350px;
 }
